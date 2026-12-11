@@ -1,3 +1,6 @@
 from django.contrib import admin
+from loans.models import Products, Request_product
 
-# Register your models here.
+
+admin.site.register(Products)
+admin.site.register(Request_product)
